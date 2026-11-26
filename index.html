@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Informação, acolhimento e caminhos para denunciar a violência contra a mulher. Você não está sozinha.">
+  <title>Quebre o silêncio — Violência contra a mulher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#090909;--surface:#141414;--red:#e53945;--muted:#aaa;--white:#f6f3f1;--line:#292525}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit}
+    .container{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+    .topline{height:4px;background:linear-gradient(90deg,#74121b,var(--red),#74121b)}
+    header{padding:26px 0;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:11px;font:800 13px "Manrope",sans-serif;letter-spacing:.16em;text-transform:uppercase}
+    .brand-mark{width:10px;height:10px;background:var(--red);border-radius:50%;box-shadow:0 0 18px #e5394570}
+    .hero{padding:clamp(66px,10vw,124px) 0 66px;text-align:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:#f08a90;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+    .eyebrow:before,.eyebrow:after{content:"";width:25px;height:1px;background:#8e3038}
+    h1{max-width:920px;margin:24px auto 20px;font:800 clamp(42px,7.5vw,88px)/1.04 "Manrope",sans-serif;letter-spacing:-.065em}
+    h1 span{color:var(--red)}
+    .intro{max-width:650px;margin:0 auto;color:#bcb7b5;font-size:clamp(16px,2vw,19px)}
+    .video-section{padding:0 0 92px}
+    .video-frame{position:relative;overflow:hidden;aspect-ratio:16/9;max-width:960px;margin:auto;background:#171313;border:1px solid #3a2527;border-radius:12px;box-shadow:0 24px 80px #0009}
+    .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .video-note{text-align:center;color:#888;font-size:12px;margin:13px 0 0}
+    .help{padding:78px 0 88px;background:#111010;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .section-kicker{color:var(--red);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+    h2{margin:10px 0 14px;font:800 clamp(30px,4.5vw,48px)/1.12 "Manrope",sans-serif;letter-spacing:-.045em}
+    .section-lead{max-width:650px;color:#b9b2b0;margin:0 0 34px}
+    .hotline{display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;padding:27px 30px;background:#211315;border:1px solid #653038;border-radius:12px;margin:34px 0 18px}
+    .hotline-label{font-size:12px;color:#e9a1a5;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+    .hotline-number{display:block;color:#fff;font:800 clamp(46px,7vw,68px)/1 "Manrope",sans-serif;letter-spacing:-.06em;text-decoration:none;margin:4px 0}
+    .hotline-copy{color:#c7b8b8;font-size:14px;margin:0}
+    .call-button{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;background:var(--red);border-radius:7px;color:white;text-decoration:none;font-weight:700;white-space:nowrap;transition:background .2s,transform .2s}
+    .call-button:hover{background:#f04b56;transform:translateY(-2px)}
+    .other-options{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+    .option{padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+    .option-number{color:var(--red);font:800 28px "Manrope",sans-serif}
+    .option h3{font:700 17px "Manrope",sans-serif;margin:7px 0}
+    .option p{margin:0;color:#aaa;font-size:14px}
+    .note{margin-top:28px;padding-left:16px;border-left:2px solid var(--red);color:#aaa;font-size:13px}
+    .note strong{color:#e9e3e1}
+    footer{padding:28px 0;color:#777;font-size:12px}
+    footer .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:640px){
+      .container{width:min(100% - 32px,1120px)}
+      header{padding:20px 0}
+      .hero{padding:68px 0 48px}
+      .video-section{padding-bottom:66px}
+      .video-frame{border-radius:7px}
+      .help{padding:62px 0}
+      .hotline{grid-template-columns:1fr;padding:22px;gap:18px}
+      .call-button{width:100%}
+      .other-options{grid-template-columns:1fr}
+      footer .container{display:block}
+      footer p{margin:6px 0}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header><div class="container"><div class="brand"><span class="brand-mark"></span> Informação também é proteção</div></div></header>
+  <main>
+    <section class="hero container">
+      <div class="eyebrow">Violência contra a mulher</div>
+      <h1>O silêncio protege o agressor.<br><span>A informação protege você.</span></h1>
+      <p class="intro">A violência nunca é culpa da vítima. Reconhecer, falar e buscar ajuda são passos importantes. Você não está sozinha.</p>
+    </section>
+    <section class="video-section container" aria-label="Vídeo de conscientização">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/mg92G5wBWus?autoplay=1&mute=1&playsinline=1&rel=0"
+          title="Vídeo de conscientização sobre a violência contra a mulher"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+      <p class="video-note">O vídeo começa sem áudio. Toque no ícone de som para ativá-lo.</p>
+    </section>
+    <section class="help" id="denunciar">
+      <div class="container">
+        <div class="section-kicker">Peça ajuda. Denuncie.</div>
+        <h2>Você não precisa enfrentar isso sozinha.</h2>
+        <p class="section-lead">Se você sofre ou presencia uma situação de violência contra a mulher, existem canais gratuitos e preparados para orientar e acolher.</p>
+        <div class="hotline">
+          <div>
+            <div class="hotline-label">Central de Atendimento à Mulher</div>
+            <a class="hotline-number" href="tel:180">Ligue 180</a>
+            <p class="hotline-copy">Gratuito, disponível 24 horas por dia, todos os dias. Orienta sobre direitos e serviços da rede de atendimento e registra denúncias.</p>
+          </div>
+          <a class="call-button" href="tel:180" aria-label="Ligar para 180">Ligar para 180</a>
+        </div>
+        <div class="other-options">
+          <article class="option">
+            <div class="option-number">190</div>
+            <h3>Emergência — Polícia Militar</h3>
+            <p>Se você estiver em perigo imediato ou presenciar uma agressão acontecendo, ligue 190.</p>
+          </article>
+          <article class="option">
+            <div class="option-number">Delegacia</div>
+            <h3>Registre uma ocorrência</h3>
+            <p>Procure uma Delegacia Especializada de Atendimento à Mulher (DEAM) ou a delegacia mais próxima. Em muitos estados também existe registro online.</p>
+          </article>
+        </div>
+        <p class="note"><strong>Se for seguro,</strong> procure alguém de confiança e peça apoio. Se o seu celular ou computador for monitorado, use um dispositivo seguro para buscar ajuda. Em uma emergência, priorize sair do local de risco e ligar 190.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container"><p>Projeto universitário de conscientização e enfrentamento à violência contra a mulher.</p><p>Informação é um caminho para proteção.</p></div></footer>
+</body>
+</html>
