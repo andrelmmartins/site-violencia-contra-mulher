@@ -30,6 +30,12 @@
     .video-section{padding:0 0 92px}
     .video-frame{position:relative;overflow:hidden;aspect-ratio:16/9;max-width:960px;margin:auto;background:#171313;border:1px solid #3a2527;border-radius:12px;box-shadow:0 24px 80px #0009}
     .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .video-actions{display:flex;justify-content:center;margin-top:18px}
+    .sound-button{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border:1px solid #8d343c;border-radius:7px;background:#211315;color:#fff;font:700 14px "DM Sans",sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+    .sound-button:hover{background:#35191d;border-color:var(--red)}
+    .sound-button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+    .sound-button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .video-note{text-align:center;color:#888;font-size:12px;margin:10px 0 0}
     .help{padding:78px 0 88px;background:#111010;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .section-kicker{color:var(--red);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
     h2{margin:10px 0 14px;font:800 clamp(30px,4.5vw,48px)/1.12 "Manrope",sans-serif;letter-spacing:-.045em}
@@ -83,6 +89,13 @@
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen></iframe>
       </div>
+      <div class="video-actions">
+        <button class="sound-button" id="unmute-video" type="button" aria-label="Ativar o áudio do vídeo" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19 6a9 9 0 0 1 0 12"/></svg>
+          Ativar som do vídeo
+        </button>
+      </div>
+      <p class="video-note" id="video-status" aria-live="polite">O vídeo começa automaticamente sem áudio. Toque no botão para ouvir.</p>
     </section>
     <section class="help" id="denunciar">
       <div class="container">
@@ -114,5 +127,34 @@
     </section>
   </main>
   <footer><div class="container"><p>Projeto universitário de conscientização e enfrentamento à violência contra a mulher.</p><p>Informação é um caminho para proteção.</p></div></footer>
+<script>
+    let awarenessPlayer;
+    const soundButton = document.getElementById("unmute-video");
+    const videoStatus = document.getElementById("video-status");
+
+    function onYouTubeIframeAPIReady() {
+      awarenessPlayer = new YT.Player("awareness-video", {
+        events: {
+          onReady: function () {
+            soundButton.disabled = false;
+          }
+        }
+      });
+    }
+
+    soundButton.addEventListener("click", function () {
+      if (!awarenessPlayer) return;
+      awarenessPlayer.unMute();
+      awarenessPlayer.setVolume(100);
+      awarenessPlayer.playVideo();
+      soundButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19 6a9 9 0 0 1 0 12"/></svg> Som ativado';
+      soundButton.setAttribute("aria-label", "Áudio do vídeo ativado");
+      videoStatus.textContent = "Áudio ativado.";
+    });
+
+    const youtubeApi = document.createElement("script");
+    youtubeApi.src = "https://www.youtube.com/iframe_api";
+    document.head.appendChild(youtubeApi);
+  </script>
 </body>
 </html>
