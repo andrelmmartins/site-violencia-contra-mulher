@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#090909"/><stop offset="1" stop-color="#241012"/></linearGradient><linearGradient id="r"><stop stop-color="#9e1c28"/><stop offset="1" stop-color="#ed3542"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/><circle cx="1050" cy="80" r="260" fill="#e53945" opacity=".08"/><path d="M0 570 1200 390v240H0Z" fill="#e53945" opacity=".08"/>
+<rect x="76" y="78" width="10" height="52" rx="5" fill="url(#r)"/>
+<text x="112" y="112" fill="#f1eeee" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">INFORMAÇÃO TAMBÉM É PROTEÇÃO</text>
+<text x="76" y="260" fill="#f7f3f3" font-family="Arial,sans-serif" font-size="76" font-weight="800">QUEBRE O</text>
+<text x="76" y="350" fill="#e53945" font-family="Arial,sans-serif" font-size="100" font-weight="900">SILÊNCIO.</text>
+<text x="80" y="414" fill="#d4cdcd" font-family="Arial,sans-serif" font-size="29">A violência contra a mulher não é normal.</text>
+<text x="80" y="456" fill="#d4cdcd" font-family="Arial,sans-serif" font-size="29">Denunciar pode salvar vidas.</text>
+<path d="M80 500H1120" stroke="#553035" stroke-width="2"/>
+<text x="80" y="568" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700">DENUNCIE 180</text>
+<text x="390" y="568" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700">EMERGÊNCIA 190</text>
+<text x="820" y="568" fill="#e9a1a5" font-family="Arial,sans-serif" font-size="25">Você não está sozinha.</text>
+<path d="M1080 80c-20-25-65-18-65 20 0 35 65 75 65 75s65-40 65-75c0-38-45-45-65-20Z" fill="none" stroke="#e53945" stroke-width="10" opacity=".8"/>
+</svg>
